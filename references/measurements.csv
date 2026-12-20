@@ -1,0 +1,39 @@
+dataset,feature_id,ref_feature,match,reason
+LINCS,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+LINCS,x002,Nuclei_AreaShape_Area,exact,
+LINCS,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+LINCS,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+LINCS,x005,,unmapped,the only reference counter is already compared with x001; one external counter cannot confirm two different X counters
+LINCS,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+LINCS,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+LINCS,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+LINCS,x009,,unmapped,"no object-level spot or organelle measurement in CellProfiler profiles; Granularity is a texture spectrum, not a count"
+LINCS,x010,,unmapped,"no object-level spot or organelle measurement in CellProfiler profiles; Granularity is a texture spectrum, not a count"
+LINCS,x011,,unmapped,"no object-level spot or organelle measurement in CellProfiler profiles; Granularity is a texture spectrum, not a count"
+LINCS,x012,,unmapped,intensity inside segmented organelle objects has no counterpart; whole-cell channel intensity is a different quantity
+LINCS,x013,,unmapped,"no object-level spot or organelle measurement in CellProfiler profiles; Granularity is a texture spectrum, not a count"
+LINCS,x014,,unmapped,"no object-level spot or organelle measurement in CellProfiler profiles; Granularity is a texture spectrum, not a count"
+LINCS,x015,,unmapped,"no object-level spot or organelle measurement in CellProfiler profiles; Granularity is a texture spectrum, not a count"
+LINCS,x016,,unmapped,intensity inside segmented organelle objects has no counterpart; whole-cell channel intensity is a different quantity
+LINCS,x017,,unmapped,"no object-level spot or organelle measurement in CellProfiler profiles; Granularity is a texture spectrum, not a count"
+LINCS,x018,,unmapped,no fibre-length measurement in the RNA channel; the only skeleton feature in JUMP is mitochondrial and LINCS has none
+LINCS,x019,,unmapped,intensity inside segmented organelle objects has no counterpart; whole-cell channel intensity is a different quantity
+JUMP,x001,Metadata_Count_Cells,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+JUMP,x002,Nuclei_AreaShape_Area,exact,
+JUMP,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+JUMP,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+JUMP,x005,,unmapped,the only reference counter is already compared with x001; one external counter cannot confirm two different X counters
+JUMP,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+JUMP,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+JUMP,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+JUMP,x009,,unmapped,"no object-level spot or organelle measurement in CellProfiler profiles; Granularity is a texture spectrum, not a count"
+JUMP,x010,,unmapped,"no object-level spot or organelle measurement in CellProfiler profiles; Granularity is a texture spectrum, not a count"
+JUMP,x011,,unmapped,"no object-level spot or organelle measurement in CellProfiler profiles; Granularity is a texture spectrum, not a count"
+JUMP,x012,,unmapped,intensity inside segmented organelle objects has no counterpart; whole-cell channel intensity is a different quantity
+JUMP,x013,,unmapped,"no object-level spot or organelle measurement in CellProfiler profiles; Granularity is a texture spectrum, not a count"
+JUMP,x014,,unmapped,"no object-level spot or organelle measurement in CellProfiler profiles; Granularity is a texture spectrum, not a count"
+JUMP,x015,,unmapped,"no object-level spot or organelle measurement in CellProfiler profiles; Granularity is a texture spectrum, not a count"
+JUMP,x016,,unmapped,intensity inside segmented organelle objects has no counterpart; whole-cell channel intensity is a different quantity
+JUMP,x017,,unmapped,"no object-level spot or organelle measurement in CellProfiler profiles; Granularity is a texture spectrum, not a count"
+JUMP,x018,,unmapped,no fibre-length measurement in the RNA channel; the only skeleton feature in JUMP is mitochondrial and LINCS has none
+JUMP,x019,,unmapped,intensity inside segmented organelle objects has no counterpart; whole-cell channel intensity is a different quantity

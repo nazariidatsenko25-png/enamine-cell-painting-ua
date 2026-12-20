@@ -1,0 +1,22 @@
+[project]
+name = "enamine-cell-painting"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = ["numpy", "pandas", "scipy", "matplotlib", "jinja2"]
+
+[project.optional-dependencies]
+references = ["pyarrow", "duckdb"]
+
+[dependency-groups]
+dev = ["pytest", "ruff", "mypy"]
+
+[build-system]
+requires = ["uv_build>=0.10,<0.11"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "enamine"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--import-mode=importlib"

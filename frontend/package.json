@@ -1,0 +1,15 @@
+{
+  "name": "enamine-frontend",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Offline dashboard checks and slide generator for Enamine (Person 4)",
+  "type": "module",
+  "scripts": {
+    "test:dom": "node tests/dom.test.mjs",
+    "slides": "node scripts/slides.mjs"
+  },
+  "devDependencies": {
+    "jsdom": "^26.1.0",
+    "pptxgenjs": "^4.0.1"
+  }
+}

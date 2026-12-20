@@ -1,0 +1,20 @@
+feature_id,source_label,object,measurement,channel,structure,priority,is_direct_count
+x001,Nuclei Nuclei Count wv1,Nuclei,Nuclei Count,wv1,DNA,1,1
+x002,Nuclei Area wv1,Nuclei,Area,wv1,DNA,2,0
+x003,Nuclei Intensity wv1,Nuclei,Intensity,wv1,DNA,3,0
+x004,Nuclei Max Intensity wv1,Nuclei,Max Intensity,wv1,DNA,4,0
+x005,Cells Cell Count wv5,Cells,Cell Count,wv5,Mito,5,1
+x006,Cells Area wv5,Cells,Area,wv5,Mito,6,0
+x007,Cells Intensity (Cell) wv5,Cells,Intensity (Cell),wv5,Mito,7,0
+x008,Cells Max Intensity wv5,Cells,Max Intensity,wv5,Mito,8,0
+x009,Organelles Cells with Org wv4,Organelles,Cells with Org,wv4,AGP,9,0
+x010,Organelles Org per Cell wv4,Organelles,Org per Cell,wv4,AGP,10,0
+x011,Organelles Area wv4,Organelles,Area,wv4,AGP,11,0
+x012,Organelles Intensity wv4,Organelles,Intensity,wv4,AGP,12,0
+x013,Organelles 1 Cells with Org wv3,Organelles 1,Cells with Org,wv3,RNA,13,0
+x014,Organelles 1 Org per Cell wv3,Organelles 1,Org per Cell,wv3,RNA,14,0
+x015,Organelles 1 Area wv3,Organelles 1,Area,wv3,RNA,15,0
+x016,Organelles 1 Intensity wv3,Organelles 1,Intensity,wv3,RNA,16,0
+x017,Organelles 2 Cells with Org wv3,Organelles 2,Cells with Org,wv3,RNA,17,0
+x018,Organelles 2 Average Fiber Length wv3,Organelles 2,Average Fiber Length,wv3,RNA,18,0
+x019,Organelles 2 Intensity wv3,Organelles 2,Intensity,wv3,RNA,19,0

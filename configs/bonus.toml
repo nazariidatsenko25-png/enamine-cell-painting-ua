@@ -1,0 +1,4 @@
+scope = "H14:L17"
+levels = ["EC20", "EC50", "EC80"]
+references = ["LINCS", "JUMP"]
+classes = ["A", "B", "C", "D", "E"]

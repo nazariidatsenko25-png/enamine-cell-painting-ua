@@ -1,0 +1,753 @@
+ref_id,feature_id,ref_feature,match,reason
+lincs.paclitaxel.0.0412.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.paclitaxel.0.1235.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.paclitaxel.0.3704.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.paclitaxel.1.1111.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.paclitaxel.3.3333.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.paclitaxel.10.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.docetaxel.0.0412.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.docetaxel.0.1235.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.docetaxel.0.3704.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.docetaxel.1.1111.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.docetaxel.3.3333.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.docetaxel.10.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.nocodazole.0.1.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.nocodazole.1.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.nocodazole.10.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.colchicine.0.0412.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.colchicine.0.1235.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.colchicine.0.3704.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.colchicine.1.1111.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.colchicine.3.3333.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.colchicine.10.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.vorinostat.0.1.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.vorinostat.1.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.vorinostat.10.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.panobinostat.0.1.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.panobinostat.1.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.panobinostat.10.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.etoposide.0.0412.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.etoposide.0.1235.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.etoposide.0.3704.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.etoposide.1.1111.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.etoposide.3.3333.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.etoposide.10.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.camptothecin.0.0412.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.camptothecin.0.1235.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.camptothecin.0.3704.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.camptothecin.1.1111.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.camptothecin.3.3333.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.camptothecin.10.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.alisertib.0.0412.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.alisertib.0.1235.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.alisertib.0.3704.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.alisertib.1.1111.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.alisertib.3.3333.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.alisertib.10.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.barasertib.0.0412.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.barasertib.0.1235.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.barasertib.0.3704.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.barasertib.1.1111.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.barasertib.3.3333.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.barasertib.10.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.volasertib.0.0412.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.volasertib.0.1235.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.volasertib.0.3704.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.volasertib.1.1111.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.volasertib.3.3333.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.volasertib.10.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.bi-2536.0.0412.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.bi-2536.0.1235.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.bi-2536.0.3704.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.bi-2536.1.1111.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.bi-2536.3.3333.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.bi-2536.10.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.homoharringtonine.0.0412.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.homoharringtonine.0.1235.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.homoharringtonine.0.3704.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.homoharringtonine.1.1111.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.homoharringtonine.3.3333.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.homoharringtonine.10.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.emetine.0.1.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.emetine.1.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.emetine.10.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.sirolimus.0.0412.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.sirolimus.0.1235.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.sirolimus.0.3704.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.sirolimus.1.1111.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.sirolimus.3.3333.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.sirolimus.10.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.everolimus.0.0412.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.everolimus.0.1235.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.everolimus.0.3704.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.everolimus.1.1111.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.everolimus.3.3333.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.everolimus.10.x001,x001,cell_count,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+lincs.paclitaxel.0.0412.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.paclitaxel.0.1235.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.paclitaxel.0.3704.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.paclitaxel.1.1111.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.paclitaxel.3.3333.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.paclitaxel.10.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.docetaxel.0.0412.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.docetaxel.0.1235.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.docetaxel.0.3704.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.docetaxel.1.1111.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.docetaxel.3.3333.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.docetaxel.10.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.nocodazole.0.1.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.nocodazole.1.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.nocodazole.10.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.colchicine.0.0412.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.colchicine.0.1235.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.colchicine.0.3704.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.colchicine.1.1111.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.colchicine.3.3333.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.colchicine.10.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.vorinostat.0.1.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.vorinostat.1.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.vorinostat.10.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.panobinostat.0.1.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.panobinostat.1.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.panobinostat.10.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.etoposide.0.0412.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.etoposide.0.1235.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.etoposide.0.3704.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.etoposide.1.1111.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.etoposide.3.3333.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.etoposide.10.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.camptothecin.0.0412.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.camptothecin.0.1235.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.camptothecin.0.3704.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.camptothecin.1.1111.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.camptothecin.3.3333.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.camptothecin.10.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.alisertib.0.0412.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.alisertib.0.1235.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.alisertib.0.3704.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.alisertib.1.1111.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.alisertib.3.3333.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.alisertib.10.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.barasertib.0.0412.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.barasertib.0.1235.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.barasertib.0.3704.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.barasertib.1.1111.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.barasertib.3.3333.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.barasertib.10.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.volasertib.0.0412.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.volasertib.0.1235.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.volasertib.0.3704.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.volasertib.1.1111.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.volasertib.3.3333.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.volasertib.10.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.bi-2536.0.0412.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.bi-2536.0.1235.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.bi-2536.0.3704.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.bi-2536.1.1111.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.bi-2536.3.3333.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.bi-2536.10.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.homoharringtonine.0.0412.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.homoharringtonine.0.1235.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.homoharringtonine.0.3704.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.homoharringtonine.1.1111.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.homoharringtonine.3.3333.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.homoharringtonine.10.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.emetine.0.1.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.emetine.1.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.emetine.10.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.sirolimus.0.0412.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.sirolimus.0.1235.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.sirolimus.0.3704.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.sirolimus.1.1111.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.sirolimus.3.3333.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.sirolimus.10.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.everolimus.0.0412.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.everolimus.0.1235.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.everolimus.0.3704.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.everolimus.1.1111.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.everolimus.3.3333.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.everolimus.10.x002,x002,Nuclei_AreaShape_Area,exact,
+lincs.paclitaxel.0.0412.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.paclitaxel.0.1235.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.paclitaxel.0.3704.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.paclitaxel.1.1111.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.paclitaxel.3.3333.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.paclitaxel.10.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.docetaxel.0.0412.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.docetaxel.0.1235.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.docetaxel.0.3704.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.docetaxel.1.1111.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.docetaxel.3.3333.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.docetaxel.10.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.nocodazole.0.1.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.nocodazole.1.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.nocodazole.10.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.colchicine.0.0412.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.colchicine.0.1235.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.colchicine.0.3704.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.colchicine.1.1111.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.colchicine.3.3333.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.colchicine.10.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.vorinostat.0.1.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.vorinostat.1.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.vorinostat.10.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.panobinostat.0.1.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.panobinostat.1.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.panobinostat.10.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.etoposide.0.0412.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.etoposide.0.1235.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.etoposide.0.3704.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.etoposide.1.1111.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.etoposide.3.3333.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.etoposide.10.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.camptothecin.0.0412.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.camptothecin.0.1235.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.camptothecin.0.3704.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.camptothecin.1.1111.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.camptothecin.3.3333.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.camptothecin.10.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.alisertib.0.0412.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.alisertib.0.1235.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.alisertib.0.3704.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.alisertib.1.1111.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.alisertib.3.3333.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.alisertib.10.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.barasertib.0.0412.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.barasertib.0.1235.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.barasertib.0.3704.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.barasertib.1.1111.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.barasertib.3.3333.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.barasertib.10.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.volasertib.0.0412.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.volasertib.0.1235.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.volasertib.0.3704.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.volasertib.1.1111.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.volasertib.3.3333.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.volasertib.10.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.bi-2536.0.0412.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.bi-2536.0.1235.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.bi-2536.0.3704.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.bi-2536.1.1111.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.bi-2536.3.3333.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.bi-2536.10.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.homoharringtonine.0.0412.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.homoharringtonine.0.1235.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.homoharringtonine.0.3704.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.homoharringtonine.1.1111.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.homoharringtonine.3.3333.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.homoharringtonine.10.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.emetine.0.1.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.emetine.1.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.emetine.10.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.sirolimus.0.0412.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.sirolimus.0.1235.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.sirolimus.0.3704.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.sirolimus.1.1111.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.sirolimus.3.3333.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.sirolimus.10.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.everolimus.0.0412.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.everolimus.0.1235.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.everolimus.0.3704.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.everolimus.1.1111.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.everolimus.3.3333.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.everolimus.10.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+lincs.paclitaxel.0.0412.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.paclitaxel.0.1235.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.paclitaxel.0.3704.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.paclitaxel.1.1111.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.paclitaxel.3.3333.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.paclitaxel.10.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.docetaxel.0.0412.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.docetaxel.0.1235.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.docetaxel.0.3704.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.docetaxel.1.1111.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.docetaxel.3.3333.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.docetaxel.10.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.nocodazole.0.1.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.nocodazole.1.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.nocodazole.10.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.colchicine.0.0412.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.colchicine.0.1235.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.colchicine.0.3704.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.colchicine.1.1111.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.colchicine.3.3333.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.colchicine.10.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.vorinostat.0.1.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.vorinostat.1.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.vorinostat.10.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.panobinostat.0.1.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.panobinostat.1.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.panobinostat.10.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.etoposide.0.0412.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.etoposide.0.1235.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.etoposide.0.3704.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.etoposide.1.1111.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.etoposide.3.3333.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.etoposide.10.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.camptothecin.0.0412.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.camptothecin.0.1235.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.camptothecin.0.3704.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.camptothecin.1.1111.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.camptothecin.3.3333.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.camptothecin.10.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.alisertib.0.0412.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.alisertib.0.1235.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.alisertib.0.3704.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.alisertib.1.1111.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.alisertib.3.3333.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.alisertib.10.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.barasertib.0.0412.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.barasertib.0.1235.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.barasertib.0.3704.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.barasertib.1.1111.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.barasertib.3.3333.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.barasertib.10.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.volasertib.0.0412.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.volasertib.0.1235.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.volasertib.0.3704.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.volasertib.1.1111.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.volasertib.3.3333.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.volasertib.10.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.bi-2536.0.0412.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.bi-2536.0.1235.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.bi-2536.0.3704.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.bi-2536.1.1111.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.bi-2536.3.3333.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.bi-2536.10.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.homoharringtonine.0.0412.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.homoharringtonine.0.1235.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.homoharringtonine.0.3704.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.homoharringtonine.1.1111.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.homoharringtonine.3.3333.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.homoharringtonine.10.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.emetine.0.1.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.emetine.1.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.emetine.10.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.sirolimus.0.0412.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.sirolimus.0.1235.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.sirolimus.0.3704.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.sirolimus.1.1111.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.sirolimus.3.3333.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.sirolimus.10.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.everolimus.0.0412.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.everolimus.0.1235.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.everolimus.0.3704.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.everolimus.1.1111.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.everolimus.3.3333.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.everolimus.10.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+lincs.unmapped.x005,x005,,unmapped,the only reference counter is already compared with x001; one external counter cannot confirm two different X counters
+lincs.paclitaxel.0.0412.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.paclitaxel.0.1235.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.paclitaxel.0.3704.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.paclitaxel.1.1111.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.paclitaxel.3.3333.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.paclitaxel.10.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.docetaxel.0.0412.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.docetaxel.0.1235.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.docetaxel.0.3704.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.docetaxel.1.1111.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.docetaxel.3.3333.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.docetaxel.10.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.nocodazole.0.1.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.nocodazole.1.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.nocodazole.10.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.colchicine.0.0412.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.colchicine.0.1235.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.colchicine.0.3704.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.colchicine.1.1111.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.colchicine.3.3333.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.colchicine.10.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.vorinostat.0.1.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.vorinostat.1.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.vorinostat.10.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.panobinostat.0.1.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.panobinostat.1.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.panobinostat.10.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.etoposide.0.0412.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.etoposide.0.1235.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.etoposide.0.3704.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.etoposide.1.1111.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.etoposide.3.3333.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.etoposide.10.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.camptothecin.0.0412.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.camptothecin.0.1235.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.camptothecin.0.3704.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.camptothecin.1.1111.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.camptothecin.3.3333.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.camptothecin.10.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.alisertib.0.0412.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.alisertib.0.1235.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.alisertib.0.3704.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.alisertib.1.1111.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.alisertib.3.3333.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.alisertib.10.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.barasertib.0.0412.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.barasertib.0.1235.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.barasertib.0.3704.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.barasertib.1.1111.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.barasertib.3.3333.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.barasertib.10.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.volasertib.0.0412.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.volasertib.0.1235.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.volasertib.0.3704.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.volasertib.1.1111.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.volasertib.3.3333.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.volasertib.10.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.bi-2536.0.0412.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.bi-2536.0.1235.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.bi-2536.0.3704.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.bi-2536.1.1111.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.bi-2536.3.3333.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.bi-2536.10.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.homoharringtonine.0.0412.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.homoharringtonine.0.1235.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.homoharringtonine.0.3704.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.homoharringtonine.1.1111.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.homoharringtonine.3.3333.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.homoharringtonine.10.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.emetine.0.1.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.emetine.1.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.emetine.10.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.sirolimus.0.0412.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.sirolimus.0.1235.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.sirolimus.0.3704.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.sirolimus.1.1111.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.sirolimus.3.3333.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.sirolimus.10.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.everolimus.0.0412.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.everolimus.0.1235.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.everolimus.0.3704.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.everolimus.1.1111.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.everolimus.3.3333.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.everolimus.10.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.paclitaxel.0.0412.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.paclitaxel.0.1235.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.paclitaxel.0.3704.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.paclitaxel.1.1111.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.paclitaxel.3.3333.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.paclitaxel.10.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.docetaxel.0.0412.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.docetaxel.0.1235.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.docetaxel.0.3704.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.docetaxel.1.1111.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.docetaxel.3.3333.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.docetaxel.10.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.nocodazole.0.1.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.nocodazole.1.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.nocodazole.10.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.colchicine.0.0412.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.colchicine.0.1235.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.colchicine.0.3704.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.colchicine.1.1111.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.colchicine.3.3333.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.colchicine.10.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.vorinostat.0.1.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.vorinostat.1.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.vorinostat.10.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.panobinostat.0.1.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.panobinostat.1.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.panobinostat.10.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.etoposide.0.0412.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.etoposide.0.1235.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.etoposide.0.3704.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.etoposide.1.1111.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.etoposide.3.3333.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.etoposide.10.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.camptothecin.0.0412.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.camptothecin.0.1235.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.camptothecin.0.3704.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.camptothecin.1.1111.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.camptothecin.3.3333.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.camptothecin.10.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.alisertib.0.0412.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.alisertib.0.1235.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.alisertib.0.3704.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.alisertib.1.1111.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.alisertib.3.3333.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.alisertib.10.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.barasertib.0.0412.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.barasertib.0.1235.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.barasertib.0.3704.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.barasertib.1.1111.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.barasertib.3.3333.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.barasertib.10.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.volasertib.0.0412.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.volasertib.0.1235.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.volasertib.0.3704.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.volasertib.1.1111.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.volasertib.3.3333.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.volasertib.10.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.bi-2536.0.0412.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.bi-2536.0.1235.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.bi-2536.0.3704.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.bi-2536.1.1111.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.bi-2536.3.3333.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.bi-2536.10.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.homoharringtonine.0.0412.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.homoharringtonine.0.1235.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.homoharringtonine.0.3704.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.homoharringtonine.1.1111.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.homoharringtonine.3.3333.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.homoharringtonine.10.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.emetine.0.1.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.emetine.1.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.emetine.10.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.sirolimus.0.0412.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.sirolimus.0.1235.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.sirolimus.0.3704.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.sirolimus.1.1111.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.sirolimus.3.3333.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.sirolimus.10.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.everolimus.0.0412.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.everolimus.0.1235.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.everolimus.0.3704.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.everolimus.1.1111.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.everolimus.3.3333.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.everolimus.10.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.paclitaxel.0.0412.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.paclitaxel.0.1235.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.paclitaxel.0.3704.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.paclitaxel.1.1111.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.paclitaxel.3.3333.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.paclitaxel.10.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.docetaxel.0.0412.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.docetaxel.0.1235.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.docetaxel.0.3704.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.docetaxel.1.1111.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.docetaxel.3.3333.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.docetaxel.10.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.nocodazole.0.1.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.nocodazole.1.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.nocodazole.10.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.colchicine.0.0412.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.colchicine.0.1235.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.colchicine.0.3704.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.colchicine.1.1111.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.colchicine.3.3333.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.colchicine.10.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.vorinostat.0.1.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.vorinostat.1.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.vorinostat.10.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.panobinostat.0.1.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.panobinostat.1.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.panobinostat.10.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.etoposide.0.0412.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.etoposide.0.1235.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.etoposide.0.3704.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.etoposide.1.1111.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.etoposide.3.3333.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.etoposide.10.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.camptothecin.0.0412.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.camptothecin.0.1235.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.camptothecin.0.3704.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.camptothecin.1.1111.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.camptothecin.3.3333.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.camptothecin.10.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.alisertib.0.0412.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.alisertib.0.1235.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.alisertib.0.3704.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.alisertib.1.1111.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.alisertib.3.3333.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.alisertib.10.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.barasertib.0.0412.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.barasertib.0.1235.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.barasertib.0.3704.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.barasertib.1.1111.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.barasertib.3.3333.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.barasertib.10.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.volasertib.0.0412.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.volasertib.0.1235.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.volasertib.0.3704.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.volasertib.1.1111.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.volasertib.3.3333.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.volasertib.10.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.bi-2536.0.0412.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.bi-2536.0.1235.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.bi-2536.0.3704.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.bi-2536.1.1111.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.bi-2536.3.3333.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.bi-2536.10.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.homoharringtonine.0.0412.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.homoharringtonine.0.1235.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.homoharringtonine.0.3704.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.homoharringtonine.1.1111.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.homoharringtonine.3.3333.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.homoharringtonine.10.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.emetine.0.1.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.emetine.1.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.emetine.10.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.sirolimus.0.0412.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.sirolimus.0.1235.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.sirolimus.0.3704.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.sirolimus.1.1111.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.sirolimus.3.3333.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.sirolimus.10.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.everolimus.0.0412.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.everolimus.0.1235.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.everolimus.0.3704.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.everolimus.1.1111.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.everolimus.3.3333.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.everolimus.10.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+lincs.unmapped.x009,x009,,unmapped,"no object-level spot or organelle measurement in CellProfiler profiles; Granularity is a texture spectrum, not a count"
+lincs.unmapped.x010,x010,,unmapped,"no object-level spot or organelle measurement in CellProfiler profiles; Granularity is a texture spectrum, not a count"
+lincs.unmapped.x011,x011,,unmapped,"no object-level spot or organelle measurement in CellProfiler profiles; Granularity is a texture spectrum, not a count"
+lincs.unmapped.x012,x012,,unmapped,intensity inside segmented organelle objects has no counterpart; whole-cell channel intensity is a different quantity
+lincs.unmapped.x013,x013,,unmapped,"no object-level spot or organelle measurement in CellProfiler profiles; Granularity is a texture spectrum, not a count"
+lincs.unmapped.x014,x014,,unmapped,"no object-level spot or organelle measurement in CellProfiler profiles; Granularity is a texture spectrum, not a count"
+lincs.unmapped.x015,x015,,unmapped,"no object-level spot or organelle measurement in CellProfiler profiles; Granularity is a texture spectrum, not a count"
+lincs.unmapped.x016,x016,,unmapped,intensity inside segmented organelle objects has no counterpart; whole-cell channel intensity is a different quantity
+lincs.unmapped.x017,x017,,unmapped,"no object-level spot or organelle measurement in CellProfiler profiles; Granularity is a texture spectrum, not a count"
+lincs.unmapped.x018,x018,,unmapped,no fibre-length measurement in the RNA channel; the only skeleton feature in JUMP is mitochondrial and LINCS has none
+lincs.unmapped.x019,x019,,unmapped,intensity inside segmented organelle objects has no counterpart; whole-cell channel intensity is a different quantity
+jump.vinblastine.0.625.x001,x001,Metadata_Count_Cells,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+jump.nocodazole.0.625.x001,x001,Metadata_Count_Cells,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+jump.nocodazole.10.x001,x001,Metadata_Count_Cells,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+jump.vorinostat.0.625.x001,x001,Metadata_Count_Cells,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+jump.vorinostat.10.x001,x001,Metadata_Count_Cells,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+jump.panobinostat.0.625.x001,x001,Metadata_Count_Cells,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+jump.etoposide.0.625.x001,x001,Metadata_Count_Cells,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+jump.topotecan.0.625.x001,x001,Metadata_Count_Cells,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+jump.tozasertib.0.625.x001,x001,Metadata_Count_Cells,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+jump.tozasertib.10.x001,x001,Metadata_Count_Cells,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+jump.volasertib.0.625.x001,x001,Metadata_Count_Cells,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+jump.volasertib.10.x001,x001,Metadata_Count_Cells,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+jump.bi-2536.0.625.x001,x001,Metadata_Count_Cells,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+jump.bi-2536.10.x001,x001,Metadata_Count_Cells,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+jump.cycloheximide.5.x001,x001,Metadata_Count_Cells,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+jump.homoharringtonine.0.625.x001,x001,Metadata_Count_Cells,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+jump.homoharringtonine.10.x001,x001,Metadata_Count_Cells,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+jump.torin-1.0.625.x001,x001,Metadata_Count_Cells,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+jump.azd8055.0.625.x001,x001,Metadata_Count_Cells,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+jump.azd8055.10.x001,x001,Metadata_Count_Cells,approximate,count comes from a separate table; whether nuclei or cell objects are counted is not documented
+jump.vinblastine.0.625.x002,x002,Nuclei_AreaShape_Area,exact,
+jump.nocodazole.0.625.x002,x002,Nuclei_AreaShape_Area,exact,
+jump.nocodazole.10.x002,x002,Nuclei_AreaShape_Area,exact,
+jump.vorinostat.0.625.x002,x002,Nuclei_AreaShape_Area,exact,
+jump.vorinostat.10.x002,x002,Nuclei_AreaShape_Area,exact,
+jump.panobinostat.0.625.x002,x002,Nuclei_AreaShape_Area,exact,
+jump.etoposide.0.625.x002,x002,Nuclei_AreaShape_Area,exact,
+jump.topotecan.0.625.x002,x002,Nuclei_AreaShape_Area,exact,
+jump.tozasertib.0.625.x002,x002,Nuclei_AreaShape_Area,exact,
+jump.tozasertib.10.x002,x002,Nuclei_AreaShape_Area,exact,
+jump.volasertib.0.625.x002,x002,Nuclei_AreaShape_Area,exact,
+jump.volasertib.10.x002,x002,Nuclei_AreaShape_Area,exact,
+jump.bi-2536.0.625.x002,x002,Nuclei_AreaShape_Area,exact,
+jump.bi-2536.10.x002,x002,Nuclei_AreaShape_Area,exact,
+jump.cycloheximide.5.x002,x002,Nuclei_AreaShape_Area,exact,
+jump.homoharringtonine.0.625.x002,x002,Nuclei_AreaShape_Area,exact,
+jump.homoharringtonine.10.x002,x002,Nuclei_AreaShape_Area,exact,
+jump.torin-1.0.625.x002,x002,Nuclei_AreaShape_Area,exact,
+jump.azd8055.0.625.x002,x002,Nuclei_AreaShape_Area,exact,
+jump.azd8055.10.x002,x002,Nuclei_AreaShape_Area,exact,
+jump.vinblastine.0.625.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+jump.nocodazole.0.625.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+jump.nocodazole.10.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+jump.vorinostat.0.625.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+jump.vorinostat.10.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+jump.panobinostat.0.625.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+jump.etoposide.0.625.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+jump.topotecan.0.625.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+jump.tozasertib.0.625.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+jump.tozasertib.10.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+jump.volasertib.0.625.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+jump.volasertib.10.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+jump.bi-2536.0.625.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+jump.bi-2536.10.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+jump.cycloheximide.5.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+jump.homoharringtonine.0.625.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+jump.homoharringtonine.10.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+jump.torin-1.0.625.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+jump.azd8055.0.625.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+jump.azd8055.10.x003,x003,Nuclei_Intensity_MeanIntensity_DNA,exact,
+jump.vinblastine.0.625.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+jump.nocodazole.0.625.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+jump.nocodazole.10.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+jump.vorinostat.0.625.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+jump.vorinostat.10.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+jump.panobinostat.0.625.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+jump.etoposide.0.625.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+jump.topotecan.0.625.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+jump.tozasertib.0.625.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+jump.tozasertib.10.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+jump.volasertib.0.625.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+jump.volasertib.10.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+jump.bi-2536.0.625.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+jump.bi-2536.10.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+jump.cycloheximide.5.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+jump.homoharringtonine.0.625.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+jump.homoharringtonine.10.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+jump.torin-1.0.625.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+jump.azd8055.0.625.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+jump.azd8055.10.x004,x004,Nuclei_Intensity_MaxIntensity_DNA,exact,
+jump.unmapped.x005,x005,,unmapped,the only reference counter is already compared with x001; one external counter cannot confirm two different X counters
+jump.vinblastine.0.625.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.nocodazole.0.625.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.nocodazole.10.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.vorinostat.0.625.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.vorinostat.10.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.panobinostat.0.625.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.etoposide.0.625.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.topotecan.0.625.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.tozasertib.0.625.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.tozasertib.10.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.volasertib.0.625.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.volasertib.10.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.bi-2536.0.625.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.bi-2536.10.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.cycloheximide.5.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.homoharringtonine.0.625.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.homoharringtonine.10.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.torin-1.0.625.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.azd8055.0.625.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.azd8055.10.x006,x006,Cells_AreaShape_Area,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.vinblastine.0.625.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.nocodazole.0.625.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.nocodazole.10.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.vorinostat.0.625.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.vorinostat.10.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.panobinostat.0.625.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.etoposide.0.625.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.topotecan.0.625.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.tozasertib.0.625.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.tozasertib.10.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.volasertib.0.625.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.volasertib.10.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.bi-2536.0.625.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.bi-2536.10.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.cycloheximide.5.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.homoharringtonine.0.625.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.homoharringtonine.10.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.torin-1.0.625.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.azd8055.0.625.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.azd8055.10.x007,x007,Cells_Intensity_MeanIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.vinblastine.0.625.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.nocodazole.0.625.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.nocodazole.10.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.vorinostat.0.625.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.vorinostat.10.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.panobinostat.0.625.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.etoposide.0.625.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.topotecan.0.625.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.tozasertib.0.625.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.tozasertib.10.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.volasertib.0.625.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.volasertib.10.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.bi-2536.0.625.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.bi-2536.10.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.cycloheximide.5.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.homoharringtonine.0.625.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.homoharringtonine.10.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.torin-1.0.625.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.azd8055.0.625.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.azd8055.10.x008,x008,Cells_Intensity_MaxIntensity_Mito,approximate,"same measurement, different cell mask: X cells are outlined in the Mito channel, the reference uses the CellProfiler cell object"
+jump.unmapped.x009,x009,,unmapped,"no object-level spot or organelle measurement in CellProfiler profiles; Granularity is a texture spectrum, not a count"
+jump.unmapped.x010,x010,,unmapped,"no object-level spot or organelle measurement in CellProfiler profiles; Granularity is a texture spectrum, not a count"
+jump.unmapped.x011,x011,,unmapped,"no object-level spot or organelle measurement in CellProfiler profiles; Granularity is a texture spectrum, not a count"
+jump.unmapped.x012,x012,,unmapped,intensity inside segmented organelle objects has no counterpart; whole-cell channel intensity is a different quantity
+jump.unmapped.x013,x013,,unmapped,"no object-level spot or organelle measurement in CellProfiler profiles; Granularity is a texture spectrum, not a count"
+jump.unmapped.x014,x014,,unmapped,"no object-level spot or organelle measurement in CellProfiler profiles; Granularity is a texture spectrum, not a count"
+jump.unmapped.x015,x015,,unmapped,"no object-level spot or organelle measurement in CellProfiler profiles; Granularity is a texture spectrum, not a count"
+jump.unmapped.x016,x016,,unmapped,intensity inside segmented organelle objects has no counterpart; whole-cell channel intensity is a different quantity
+jump.unmapped.x017,x017,,unmapped,"no object-level spot or organelle measurement in CellProfiler profiles; Granularity is a texture spectrum, not a count"
+jump.unmapped.x018,x018,,unmapped,no fibre-length measurement in the RNA channel; the only skeleton feature in JUMP is mitochondrial and LINCS has none
+jump.unmapped.x019,x019,,unmapped,intensity inside segmented organelle objects has no counterpart; whole-cell channel intensity is a different quantity

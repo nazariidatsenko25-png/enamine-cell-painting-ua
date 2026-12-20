@@ -1,0 +1,13 @@
+levels = ["EC20", "EC50", "EC90"]
+methods = ["count", "full", "no_counts"]
+top_k = [10, 5]
+tie_tolerance = 1e-12
+
+# Plan B settings. Shared paths and the warm-up rules stay in base.toml.
+# dataset: auto compares the upstream manifest with contracts/snapshot.json,
+# real and synthetic force the label written into analysis/manifest.json.
+dataset = "auto"
+# Fixed order of the score columns in validation.csv.
+compounds = ["Piperine", "Cmpd 1", "Cmpd 2", "Cmpd 3"]
+# Removed before the fit of the no_counts method only. f238 stays a candidate.
+no_counts_excluded = ["f001", "f088"]

@@ -1,0 +1,8 @@
+contracts = "contracts"
+raw = "data/raw"
+outputs = "outputs"
+ddof = 1
+cv_min = 0.001
+abs_r_max = 0.95
+signal_min = 0.8
+count_column = "Nuclei Nuclei Count wv1"

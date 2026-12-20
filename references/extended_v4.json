@@ -1,0 +1,1091 @@
+{
+  "dataset_scope": {
+    "jump_rich_files": 92,
+    "lincs_dmso_wells": 3720,
+    "lincs_plates": 160,
+    "lincs_treated_wells": 2904,
+    "slices_total": 7
+  },
+  "density_residualization": [
+    {
+      "class_id": "A",
+      "dataset": "LINCS",
+      "med_resid_x002_pct": 75.5,
+      "med_resid_x003_pct": 8.1,
+      "med_resid_x006_pct": 18.9,
+      "n_wells": 90,
+      "raw_triplet": 60,
+      "raw_with_max": 0,
+      "resid_triplet": 16,
+      "resid_with_max": 0
+    },
+    {
+      "class_id": "B",
+      "dataset": "LINCS",
+      "med_resid_x002_pct": -1.1,
+      "med_resid_x003_pct": 3.3,
+      "med_resid_x006_pct": 2.2,
+      "n_wells": 15,
+      "raw_triplet": 1,
+      "raw_with_max": 1,
+      "resid_triplet": 4,
+      "resid_with_max": 2
+    },
+    {
+      "class_id": "C",
+      "dataset": "LINCS",
+      "med_resid_x002_pct": 68.5,
+      "med_resid_x003_pct": -14.9,
+      "med_resid_x006_pct": -0.2,
+      "n_wells": 12,
+      "raw_triplet": 12,
+      "raw_with_max": 11,
+      "resid_triplet": 6,
+      "resid_with_max": 5
+    },
+    {
+      "class_id": "D",
+      "dataset": "LINCS",
+      "med_resid_x002_pct": 63.4,
+      "med_resid_x003_pct": 3.1,
+      "med_resid_x006_pct": 31.2,
+      "n_wells": 110,
+      "raw_triplet": 64,
+      "raw_with_max": 12,
+      "resid_triplet": 28,
+      "resid_with_max": 6
+    },
+    {
+      "class_id": "E",
+      "dataset": "LINCS",
+      "med_resid_x002_pct": -12.1,
+      "med_resid_x003_pct": 3.5,
+      "med_resid_x006_pct": -9.2,
+      "n_wells": 75,
+      "raw_triplet": 29,
+      "raw_with_max": 27,
+      "resid_triplet": 2,
+      "resid_with_max": 2
+    },
+    {
+      "class_id": "A",
+      "dataset": "JUMP",
+      "med_resid_x002_pct": -12.9,
+      "med_resid_x003_pct": -14.2,
+      "med_resid_x006_pct": -82.0,
+      "n_wells": 13,
+      "raw_triplet": 0,
+      "raw_with_max": 0,
+      "resid_triplet": 0,
+      "resid_with_max": 0
+    },
+    {
+      "class_id": "B",
+      "dataset": "JUMP",
+      "med_resid_x002_pct": -10.1,
+      "med_resid_x003_pct": -3.3,
+      "med_resid_x006_pct": -72.8,
+      "n_wells": 13,
+      "raw_triplet": 1,
+      "raw_with_max": 1,
+      "resid_triplet": 1,
+      "resid_with_max": 1
+    },
+    {
+      "class_id": "C",
+      "dataset": "JUMP",
+      "med_resid_x002_pct": 34.2,
+      "med_resid_x003_pct": -17.4,
+      "med_resid_x006_pct": 44.7,
+      "n_wells": 15,
+      "raw_triplet": 15,
+      "raw_with_max": 15,
+      "resid_triplet": 15,
+      "resid_with_max": 15
+    },
+    {
+      "class_id": "D",
+      "dataset": "JUMP",
+      "med_resid_x002_pct": -9.8,
+      "med_resid_x003_pct": -12.2,
+      "med_resid_x006_pct": -70.4,
+      "n_wells": 21,
+      "raw_triplet": 4,
+      "raw_with_max": 4,
+      "resid_triplet": 5,
+      "resid_with_max": 5
+    },
+    {
+      "class_id": "E",
+      "dataset": "JUMP",
+      "med_resid_x002_pct": -7.5,
+      "med_resid_x003_pct": -4.2,
+      "med_resid_x006_pct": -62.5,
+      "n_wells": 30,
+      "raw_triplet": 1,
+      "raw_with_max": 1,
+      "resid_triplet": 0,
+      "resid_with_max": 0
+    }
+  ],
+  "fer_audit": [
+    {
+      "fer_e": "0/7 (0%)",
+      "fer_pct": 0.0,
+      "other_rejected": 13,
+      "other_total": 104,
+      "power_pct": 12.5,
+      "rule": "LOCO_unanimous_exact3(x002,x003,x006)",
+      "safe_le_15": true,
+      "scope": "v3_LINCS_JUMP",
+      "true_rejected": 0,
+      "true_total": 24
+    },
+    {
+      "fer_e": "0/7 (0%)",
+      "fer_pct": 0.0,
+      "other_rejected": 21,
+      "other_total": 104,
+      "power_pct": 20.2,
+      "rule": "LOCO_unanimous_exact4(+x004)",
+      "safe_le_15": true,
+      "scope": "v3_LINCS_JUMP",
+      "true_rejected": 0,
+      "true_total": 24
+    },
+    {
+      "fer_e": "2/7 (29%)",
+      "fer_pct": 29.2,
+      "other_rejected": 67,
+      "other_total": 104,
+      "power_pct": 64.4,
+      "rule": "LOCO_majority23_exact4(+x004)",
+      "safe_le_15": false,
+      "scope": "v3_LINCS_JUMP",
+      "true_rejected": 7,
+      "true_total": 24
+    },
+    {
+      "fer_e": "nan",
+      "fer_pct": 33.3,
+      "other_rejected": 23,
+      "other_total": 23,
+      "power_pct": 100.0,
+      "rule": "Direct_pattern_with_mito_2of3_for_C",
+      "safe_le_15": false,
+      "scope": "v3_LINCS_JUMP",
+      "true_rejected": 1,
+      "true_total": 3
+    },
+    {
+      "fer_e": "1/3 (33%)",
+      "fer_pct": 5.7,
+      "other_rejected": 0,
+      "other_total": 140,
+      "power_pct": 0.0,
+      "rule": "LOCO_unanimous_exact4(+x004)",
+      "safe_le_15": true,
+      "scope": "LINCS_B1_A549_48H",
+      "true_rejected": 2,
+      "true_total": 35
+    },
+    {
+      "fer_e": "nan",
+      "fer_pct": 100.0,
+      "other_rejected": 26,
+      "other_total": 26,
+      "power_pct": 100.0,
+      "rule": "Direct_pattern_with_mito_2of3_for_C",
+      "safe_le_15": false,
+      "scope": "LINCS_B1_A549_48H",
+      "true_rejected": 9,
+      "true_total": 9
+    },
+    {
+      "fer_e": "0/4 (0%)",
+      "fer_pct": 0.0,
+      "other_rejected": 36,
+      "other_total": 100,
+      "power_pct": 36.0,
+      "rule": "LOCO_unanimous_exact4(+x004)",
+      "safe_le_15": true,
+      "scope": "LINCS_B2_MCF7_24H",
+      "true_rejected": 0,
+      "true_total": 25
+    },
+    {
+      "fer_e": "4/4 (100%)",
+      "fer_pct": 16.0,
+      "other_rejected": 58,
+      "other_total": 100,
+      "power_pct": 58.0,
+      "rule": "LOCO_majority23_exact4(+x004)",
+      "safe_le_15": false,
+      "scope": "LINCS_B2_MCF7_24H",
+      "true_rejected": 4,
+      "true_total": 25
+    },
+    {
+      "fer_e": "0/4 (0%)",
+      "fer_pct": 0.0,
+      "other_rejected": 24,
+      "other_total": 100,
+      "power_pct": 24.0,
+      "rule": "LOCO_unanimous_exact4(+x004)",
+      "safe_le_15": true,
+      "scope": "LINCS_B2_MCF7_48H",
+      "true_rejected": 0,
+      "true_total": 25
+    },
+    {
+      "fer_e": "0/4 (0%)",
+      "fer_pct": 4.0,
+      "other_rejected": 37,
+      "other_total": 100,
+      "power_pct": 37.0,
+      "rule": "LOCO_unanimous_exact4(+x004)",
+      "safe_le_15": true,
+      "scope": "LINCS_B2_U2OS_24H",
+      "true_rejected": 1,
+      "true_total": 25
+    }
+  ],
+  "loco_benchmarks": [
+    {
+      "accuracy_pct": 15.4,
+      "baseline_pct": 26.9,
+      "correct": 4,
+      "id": "v3_4feat_sign_share",
+      "label": "v3: лише знаки (4 ознаки)",
+      "lift_pp": -11.5,
+      "n_eval": 26
+    },
+    {
+      "accuracy_pct": 46.2,
+      "baseline_pct": 26.9,
+      "correct": 12,
+      "id": "v3_4feat_clipped_pct",
+      "label": "v3: з величиною (clipped %)",
+      "lift_pp": 19.2,
+      "n_eval": 26
+    },
+    {
+      "accuracy_pct": 38.5,
+      "baseline_pct": 30.8,
+      "correct": 5,
+      "id": "v3_transfer_LINCS_to_JUMP",
+      "label": "v3 перенос: LINCS → JUMP",
+      "lift_pp": 7.7,
+      "n_eval": 13
+    },
+    {
+      "accuracy_pct": 46.2,
+      "baseline_pct": 30.8,
+      "correct": 6,
+      "id": "v3_transfer_JUMP_to_LINCS",
+      "label": "v3 перенос: JUMP → LINCS",
+      "lift_pp": 15.4,
+      "n_eval": 13
+    },
+    {
+      "accuracy_pct": 57.1,
+      "baseline_pct": 31.4,
+      "correct": 20,
+      "id": "LINCS_B1_A549_48H_8feat_rich_pct",
+      "label": "B1 A549 48 год (8 ознак, %)",
+      "lift_pp": 25.7,
+      "n_eval": 35
+    },
+    {
+      "accuracy_pct": 65.0,
+      "baseline_pct": 35.0,
+      "correct": 13,
+      "id": "B1_primary_only_8feat_pct",
+      "label": "B1 чисті мішені (8 ознак, %)",
+      "lift_pp": 30.0,
+      "n_eval": 20
+    },
+    {
+      "accuracy_pct": 68.0,
+      "baseline_pct": 36.0,
+      "correct": 17,
+      "id": "LINCS_B2_A549_48H_4feat_sign",
+      "label": "B2 A549 48 год (4 ознаки, знаки)",
+      "lift_pp": 32.0,
+      "n_eval": 25
+    },
+    {
+      "accuracy_pct": 64.0,
+      "baseline_pct": 36.0,
+      "correct": 16,
+      "id": "LINCS_B2_MCF7_24H_4feat_pct",
+      "label": "B2 MCF7 24 год (4 ознаки, %)",
+      "lift_pp": 28.0,
+      "n_eval": 25
+    },
+    {
+      "accuracy_pct": 56.0,
+      "baseline_pct": 36.0,
+      "correct": 14,
+      "id": "LINCS_B2_MCF7_48H_4feat_pct",
+      "label": "B2 MCF7 48 год (4 ознаки, %)",
+      "lift_pp": 20.0,
+      "n_eval": 25
+    },
+    {
+      "accuracy_pct": 76.0,
+      "baseline_pct": 36.0,
+      "correct": 19,
+      "id": "LINCS_B2_U2OS_24H_8feat_rich_sign",
+      "label": "B2 U2OS 24 год (8 ознак, знаки)",
+      "lift_pp": 40.0,
+      "n_eval": 25
+    },
+    {
+      "accuracy_pct": 52.0,
+      "baseline_pct": 36.0,
+      "correct": 13,
+      "id": "transfer_LINCS_B1_A549_48H_to_LINCS_B2_MCF7_48H_8feat",
+      "label": "Міжлінійний: A549 → MCF7 48 год",
+      "lift_pp": 16.0,
+      "n_eval": 25
+    }
+  ],
+  "slices": [
+    {
+      "cell_line": "A549",
+      "classes": {
+        "A": {
+          "med_int_dna_pct": null,
+          "med_ret_pct": 13.5,
+          "med_x002_pct": 99.3,
+          "triplet_passed": 60,
+          "triplet_total": 90,
+          "win60_110_passed": 0,
+          "win60_110_total": 0,
+          "with_max_passed": 0,
+          "with_max_total": 90
+        },
+        "B": {
+          "med_int_dna_pct": null,
+          "med_ret_pct": 89.3,
+          "med_x002_pct": 1.6,
+          "triplet_passed": 1,
+          "triplet_total": 15,
+          "win60_110_passed": 0,
+          "win60_110_total": 5,
+          "with_max_passed": 1,
+          "with_max_total": 15
+        },
+        "C": {
+          "med_int_dna_pct": null,
+          "med_ret_pct": 10.9,
+          "med_x002_pct": 92.9,
+          "triplet_passed": 12,
+          "triplet_total": 12,
+          "win60_110_passed": 0,
+          "win60_110_total": 0,
+          "with_max_passed": 11,
+          "with_max_total": 12
+        },
+        "D": {
+          "med_int_dna_pct": null,
+          "med_ret_pct": 18.7,
+          "med_x002_pct": 87.6,
+          "triplet_passed": 64,
+          "triplet_total": 110,
+          "win60_110_passed": 4,
+          "win60_110_total": 15,
+          "with_max_passed": 12,
+          "with_max_total": 110
+        },
+        "E": {
+          "med_int_dna_pct": null,
+          "med_ret_pct": 29.6,
+          "med_x002_pct": 4.7,
+          "triplet_passed": 29,
+          "triplet_total": 75,
+          "win60_110_passed": 16,
+          "win60_110_total": 23,
+          "with_max_passed": 27,
+          "with_max_total": 75
+        }
+      },
+      "has_int_dna": false,
+      "id": "v3_LINCS",
+      "label": "v3 LINCS (cpg0004)",
+      "note": "Базовий зріз v3 після крайового фільтра; без int_DNA.",
+      "timepoint": "48 год"
+    },
+    {
+      "cell_line": "U2OS",
+      "classes": {
+        "A": {
+          "med_int_dna_pct": -13.9,
+          "med_ret_pct": 30.4,
+          "med_x002_pct": -13.4,
+          "triplet_passed": 0,
+          "triplet_total": 13,
+          "win60_110_passed": 0,
+          "win60_110_total": 0,
+          "with_max_passed": 0,
+          "with_max_total": 13
+        },
+        "B": {
+          "med_int_dna_pct": 0.1,
+          "med_ret_pct": 31.7,
+          "med_x002_pct": -10.6,
+          "triplet_passed": 1,
+          "triplet_total": 13,
+          "win60_110_passed": 1,
+          "win60_110_total": 4,
+          "with_max_passed": 1,
+          "with_max_total": 13
+        },
+        "C": {
+          "med_int_dna_pct": 21.2,
+          "med_ret_pct": 40.3,
+          "med_x002_pct": 33.8,
+          "triplet_passed": 15,
+          "triplet_total": 15,
+          "win60_110_passed": 0,
+          "win60_110_total": 0,
+          "with_max_passed": 15,
+          "with_max_total": 15
+        },
+        "D": {
+          "med_int_dna_pct": 28.5,
+          "med_ret_pct": 32.2,
+          "med_x002_pct": -10.3,
+          "triplet_passed": 4,
+          "triplet_total": 21,
+          "win60_110_passed": 0,
+          "win60_110_total": 1,
+          "with_max_passed": 4,
+          "with_max_total": 21
+        },
+        "E": {
+          "med_int_dna_pct": -7.7,
+          "med_ret_pct": 53.3,
+          "med_x002_pct": -7.9,
+          "triplet_passed": 1,
+          "triplet_total": 30,
+          "win60_110_passed": 1,
+          "win60_110_total": 6,
+          "with_max_passed": 1,
+          "with_max_total": 30
+        }
+      },
+      "has_int_dna": true,
+      "id": "v3_JUMP",
+      "label": "v3 JUMP (cpg0016)",
+      "note": "Базовий зріз JUMP після крайового фільтра; int_DNA з JUMP_RICH.",
+      "timepoint": "48–72 год"
+    },
+    {
+      "cell_line": "A549",
+      "classes": {
+        "A": {
+          "med_int_dna_pct": 96.3,
+          "med_ret_pct": 13.5,
+          "med_x002_pct": 89.6,
+          "triplet_passed": 161,
+          "triplet_total": 225,
+          "win60_110_passed": 4,
+          "win60_110_total": 11,
+          "with_max_passed": 13,
+          "with_max_total": 225
+        },
+        "B": {
+          "med_int_dna_pct": 5.4,
+          "med_ret_pct": 52.5,
+          "med_x002_pct": 4.5,
+          "triplet_passed": 32,
+          "triplet_total": 110,
+          "win60_110_passed": 12,
+          "win60_110_total": 44,
+          "with_max_passed": 26,
+          "with_max_total": 110
+        },
+        "C": {
+          "med_int_dna_pct": 22.0,
+          "med_ret_pct": 18.4,
+          "med_x002_pct": 56.8,
+          "triplet_passed": 214,
+          "triplet_total": 272,
+          "win60_110_passed": 12,
+          "win60_110_total": 44,
+          "with_max_passed": 192,
+          "with_max_total": 272
+        },
+        "D": {
+          "med_int_dna_pct": 85.6,
+          "med_ret_pct": 21.9,
+          "med_x002_pct": 79.0,
+          "triplet_passed": 173,
+          "triplet_total": 310,
+          "win60_110_passed": 29,
+          "win60_110_total": 64,
+          "with_max_passed": 75,
+          "with_max_total": 310
+        },
+        "E": {
+          "med_int_dna_pct": 1.2,
+          "med_ret_pct": 38.8,
+          "med_x002_pct": 7.0,
+          "triplet_passed": 44,
+          "triplet_total": 85,
+          "win60_110_passed": 14,
+          "win60_110_total": 18,
+          "with_max_passed": 39,
+          "with_max_total": 85
+        }
+      },
+      "has_int_dna": true,
+      "id": "LINCS_B1_A549_48H",
+      "label": "B1 A549 48 год",
+      "note": "100 планшетів Batch 1; чистий int_DNA; у вікні 60–110 % для C немає чистих TOP1-лунок.",
+      "timepoint": "48 год"
+    },
+    {
+      "cell_line": "A549",
+      "classes": {
+        "A": {
+          "med_int_dna_pct": 85.6,
+          "med_ret_pct": 19.9,
+          "med_x002_pct": 60.9,
+          "triplet_passed": 8,
+          "triplet_total": 45,
+          "win60_110_passed": 0,
+          "win60_110_total": 7,
+          "with_max_passed": 0,
+          "with_max_total": 45
+        },
+        "B": {
+          "med_int_dna_pct": 4.1,
+          "med_ret_pct": 73.9,
+          "med_x002_pct": 8.5,
+          "triplet_passed": 48,
+          "triplet_total": 110,
+          "win60_110_passed": 12,
+          "win60_110_total": 40,
+          "with_max_passed": 47,
+          "with_max_total": 110
+        },
+        "C": {
+          "med_int_dna_pct": 18.1,
+          "med_ret_pct": 13.7,
+          "med_x002_pct": 46.6,
+          "triplet_passed": 30,
+          "triplet_total": 45,
+          "win60_110_passed": 0,
+          "win60_110_total": 0,
+          "with_max_passed": 21,
+          "with_max_total": 45
+        },
+        "D": {
+          "med_int_dna_pct": 72.8,
+          "med_ret_pct": 23.8,
+          "med_x002_pct": 64.8,
+          "triplet_passed": 64,
+          "triplet_total": 135,
+          "win60_110_passed": 3,
+          "win60_110_total": 23,
+          "with_max_passed": 31,
+          "with_max_total": 135
+        },
+        "E": {
+          "med_int_dna_pct": -0.9,
+          "med_ret_pct": 35.6,
+          "med_x002_pct": -2.3,
+          "triplet_passed": 6,
+          "triplet_total": 60,
+          "win60_110_passed": 5,
+          "win60_110_total": 17,
+          "with_max_passed": 6,
+          "with_max_total": 60
+        }
+      },
+      "has_int_dna": true,
+      "id": "LINCS_B2_A549_48H",
+      "label": "B2 A549 48 год",
+      "note": "15 планшетів Batch 2; клас B у вікні 60–110 % дає 12/40 трійку й with_max.",
+      "timepoint": "48 год"
+    },
+    {
+      "cell_line": "MCF-7 (РМЖ)",
+      "classes": {
+        "A": {
+          "med_int_dna_pct": 57.0,
+          "med_ret_pct": 14.3,
+          "med_x002_pct": 36.3,
+          "triplet_passed": 30,
+          "triplet_total": 45,
+          "win60_110_passed": 0,
+          "win60_110_total": 7,
+          "with_max_passed": 1,
+          "with_max_total": 45
+        },
+        "B": {
+          "med_int_dna_pct": -1.6,
+          "med_ret_pct": 95.3,
+          "med_x002_pct": -1.5,
+          "triplet_passed": 5,
+          "triplet_total": 110,
+          "win60_110_passed": 2,
+          "win60_110_total": 44,
+          "with_max_passed": 1,
+          "with_max_total": 110
+        },
+        "C": {
+          "med_int_dna_pct": -3.5,
+          "med_ret_pct": 33.4,
+          "med_x002_pct": 14.2,
+          "triplet_passed": 35,
+          "triplet_total": 45,
+          "win60_110_passed": 11,
+          "win60_110_total": 11,
+          "with_max_passed": 29,
+          "with_max_total": 45
+        },
+        "D": {
+          "med_int_dna_pct": 72.5,
+          "med_ret_pct": 49.4,
+          "med_x002_pct": 49.3,
+          "triplet_passed": 47,
+          "triplet_total": 135,
+          "win60_110_passed": 14,
+          "win60_110_total": 42,
+          "with_max_passed": 13,
+          "with_max_total": 135
+        },
+        "E": {
+          "med_int_dna_pct": -5.8,
+          "med_ret_pct": 88.2,
+          "med_x002_pct": -4.5,
+          "triplet_passed": 3,
+          "triplet_total": 60,
+          "win60_110_passed": 0,
+          "win60_110_total": 30,
+          "with_max_passed": 0,
+          "with_max_total": 60
+        }
+      },
+      "has_int_dna": true,
+      "id": "LINCS_B2_MCF7_24H",
+      "label": "B2 MCF7 24 год",
+      "note": "У вікні 60–110 % класу C 10 з 11 лунок — інтеркалятори (ризик конкуренції з барвником) і лише 1 з 1 — CPT.",
+      "timepoint": "24 год"
+    },
+    {
+      "cell_line": "MCF-7 (РМЖ)",
+      "classes": {
+        "A": {
+          "med_int_dna_pct": 54.5,
+          "med_ret_pct": 19.0,
+          "med_x002_pct": 31.5,
+          "triplet_passed": 29,
+          "triplet_total": 45,
+          "win60_110_passed": 6,
+          "win60_110_total": 10,
+          "with_max_passed": 5,
+          "with_max_total": 45
+        },
+        "B": {
+          "med_int_dna_pct": -0.3,
+          "med_ret_pct": 65.8,
+          "med_x002_pct": 0.7,
+          "triplet_passed": 46,
+          "triplet_total": 110,
+          "win60_110_passed": 5,
+          "win60_110_total": 49,
+          "with_max_passed": 25,
+          "with_max_total": 110
+        },
+        "C": {
+          "med_int_dna_pct": -1.8,
+          "med_ret_pct": 9.2,
+          "med_x002_pct": 28.9,
+          "triplet_passed": 36,
+          "triplet_total": 45,
+          "win60_110_passed": 0,
+          "win60_110_total": 0,
+          "with_max_passed": 33,
+          "with_max_total": 45
+        },
+        "D": {
+          "med_int_dna_pct": 72.7,
+          "med_ret_pct": 21.0,
+          "med_x002_pct": 73.2,
+          "triplet_passed": 100,
+          "triplet_total": 135,
+          "win60_110_passed": 12,
+          "win60_110_total": 22,
+          "with_max_passed": 45,
+          "with_max_total": 135
+        },
+        "E": {
+          "med_int_dna_pct": -4.2,
+          "med_ret_pct": 35.2,
+          "med_x002_pct": -5.8,
+          "triplet_passed": 10,
+          "triplet_total": 60,
+          "win60_110_passed": 0,
+          "win60_110_total": 14,
+          "with_max_passed": 3,
+          "with_max_total": 60
+        }
+      },
+      "has_int_dna": true,
+      "id": "LINCS_B2_MCF7_48H",
+      "label": "B2 MCF7 48 год",
+      "note": "Лінія РМЖ (48 год); топ-7 найближчих 6-ознакових лунок належать підгрупі Aurora (D).",
+      "timepoint": "48 год"
+    },
+    {
+      "cell_line": "U2OS",
+      "classes": {
+        "A": {
+          "med_int_dna_pct": 48.1,
+          "med_ret_pct": 44.4,
+          "med_x002_pct": 21.7,
+          "triplet_passed": 5,
+          "triplet_total": 45,
+          "win60_110_passed": 0,
+          "win60_110_total": 4,
+          "with_max_passed": 0,
+          "with_max_total": 45
+        },
+        "B": {
+          "med_int_dna_pct": 3.4,
+          "med_ret_pct": 94.9,
+          "med_x002_pct": -1.1,
+          "triplet_passed": 13,
+          "triplet_total": 110,
+          "win60_110_passed": 12,
+          "win60_110_total": 53,
+          "with_max_passed": 13,
+          "with_max_total": 110
+        },
+        "C": {
+          "med_int_dna_pct": 5.6,
+          "med_ret_pct": 69.3,
+          "med_x002_pct": 24.6,
+          "triplet_passed": 26,
+          "triplet_total": 45,
+          "win60_110_passed": 25,
+          "win60_110_total": 30,
+          "with_max_passed": 25,
+          "with_max_total": 45
+        },
+        "D": {
+          "med_int_dna_pct": 49.1,
+          "med_ret_pct": 65.0,
+          "med_x002_pct": 15.2,
+          "triplet_passed": 25,
+          "triplet_total": 135,
+          "win60_110_passed": 10,
+          "win60_110_total": 59,
+          "with_max_passed": 14,
+          "with_max_total": 135
+        },
+        "E": {
+          "med_int_dna_pct": -11.6,
+          "med_ret_pct": 109.7,
+          "med_x002_pct": 1.1,
+          "triplet_passed": 10,
+          "triplet_total": 60,
+          "win60_110_passed": 0,
+          "win60_110_total": 15,
+          "with_max_passed": 10,
+          "with_max_total": 60
+        }
+      },
+      "has_int_dna": true,
+      "id": "LINCS_B2_U2OS_24H",
+      "label": "B2 U2OS 24 год",
+      "note": "Чистий неінтеркалюючий CPT (68–112 % клітин): 14/15 трійка, 13/15 with_max — закриває прогалину v3.",
+      "timepoint": "24 год"
+    }
+  ],
+  "slide_claims": {
+    "c_window": "U2OS 24 год CPT (60–110 %): 14/15 трійка, 13/15 з x004↓",
+    "convergent_excl": "Конвергентно суперечать: A, PLK1, трансляція, АТФ-mTOR",
+    "density_caveat": "Поправка на густину LINCS: E 29/75→2/75 і C 12/12→6/12 (JUMP C 15/15)",
+    "dna_caveat": "Проксі x002×x003 = +0,3 % проти int_DNA +13…+58 % (C) і +48…+102 % (A)",
+    "fer_guard": "0/4 формально (FER ≤ 6 %); majority 2/3 → 29,2 % помилок",
+    "organelles": "Органели (3/3 поза DMSO): x010 AGP +23,3 % · x014 RNA +25,1 % · x002×x003 +0,3 %",
+    "unresolved_subs": "Не виключені: Aurora (D), classI_HDAC (B), рапалоги (E)"
+  },
+  "subgroups": [
+    {
+      "class_id": "A",
+      "ext_triplet": 84,
+      "ext_wells": 115,
+      "ext_with_max": 6,
+      "int_dna_range_uk": "+101,7…+101,7 %",
+      "note_uk": "0/90 with_max у v3 LINCS (x004↑ 90/90); int_DNA +101,7 % (B1 A549).",
+      "stance_v4": "contradicted",
+      "subgroup": "stabilizer"
+    },
+    {
+      "class_id": "A",
+      "ext_triplet": 149,
+      "ext_wells": 290,
+      "ext_with_max": 13,
+      "int_dna_range_uk": "+48,1…+89,5 %",
+      "note_uk": "with_max 13/290 у 5 розш. LINCS, int_DNA +48…+89,5 %; у JUMP 0/13.",
+      "stance_v4": "contradicted",
+      "subgroup": "destabilizer"
+    },
+    {
+      "class_id": "B",
+      "ext_triplet": 42,
+      "ext_wells": 235,
+      "ext_with_max": 26,
+      "int_dna_range_uk": "−0,3…+9,4 %",
+      "note_uk": "Конфлікт v3 B+EC80+x003 (вориностат) не узагальнюється на інші HDACi; int_DNA плоска (−0,3…+9,4 %).",
+      "stance_v4": "disfavoured",
+      "subgroup": "pan_HDAC"
+    },
+    {
+      "class_id": "B",
+      "ext_triplet": 102,
+      "ext_wells": 315,
+      "ext_with_max": 86,
+      "int_dna_range_uk": "−4,4…+4,3 %",
+      "note_uk": "entinostat: 12/40 with_max у B2_A549 (60–110 %), 8/15 найближчих 6-ознакових лунок, med x002 −2,4…+5,9 % (до +15 %).",
+      "stance_v4": "unresolved_secondary",
+      "subgroup": "classI_HDAC"
+    },
+    {
+      "class_id": "C",
+      "ext_triplet": 92,
+      "ext_wells": 102,
+      "ext_with_max": 58,
+      "int_dna_range_uk": "+13,3…+58,4 %",
+      "note_uk": "camptothecin (U2OS 24 год, 68–112 % клітин): 14/15 трійка, 13/15 with_max, int_DNA +18,2 %; MCF7 24 год: 14/15 трійка, 1/1 у вікні.",
+      "stance_v4": "leading",
+      "subgroup": "TOP1_poison"
+    },
+    {
+      "class_id": "C",
+      "ext_triplet": 245,
+      "ext_wells": 325,
+      "ext_with_max": 239,
+      "int_dna_range_uk": "−50,3…+19,8 %",
+      "note_uk": "У MCF7 24 год 10/11 лунок C у вікні 60–110 % — інтеркалятори (epirubicin, mitoxantrone): ризик конкуренції з Hoechst!",
+      "stance_v4": "consistent_caveat_dye",
+      "subgroup": "TOP2_intercalator"
+    },
+    {
+      "class_id": "C",
+      "ext_triplet": 4,
+      "ext_wells": 25,
+      "ext_with_max": 3,
+      "int_dna_range_uk": "+3,5…+3,5 %",
+      "note_uk": "merbarone слабкий/неактивний у B1 (4/25 трійка, 3/25 with_max).",
+      "stance_v4": "inactive",
+      "subgroup": "TOP2_catalytic"
+    },
+    {
+      "class_id": "D",
+      "ext_triplet": 239,
+      "ext_wells": 555,
+      "ext_with_max": 149,
+      "int_dna_range_uk": "+20,8…+108,7 %",
+      "note_uk": "enmd-2076, tozasertib, mk-5108, alisertib: топ-7 найближчих лунок у MCF7 48 год; сумісно з TP53-мутантною MDA-MB-231.",
+      "stance_v4": "unresolved_main_alt",
+      "subgroup": "Aurora (A/B/pan)"
+    },
+    {
+      "class_id": "D",
+      "ext_triplet": 144,
+      "ext_wells": 205,
+      "ext_with_max": 14,
+      "int_dna_range_uk": "+59,1…+102,1 %",
+      "note_uk": "volasertib, gsk461364, bi-2536: with_max 0–13 % у B1/JUMP, x004↑ 54/55 у v3 LINCS, int_DNA +59…+102 % (виняток B2_A549 bi-2536 5/15).",
+      "stance_v4": "contradicted",
+      "subgroup": "PLK1 (+BRD4)"
+    },
+    {
+      "class_id": "E",
+      "ext_triplet": 23,
+      "ext_wells": 150,
+      "ext_with_max": 13,
+      "int_dna_range_uk": "−12,9…+5,0 %",
+      "note_uk": "CHX/HHT/emetine здебільшого суперечать (хоча в U2OS 24 год HHT 7/15 with_max), протилежна біологія розміру клітини.",
+      "stance_v4": "contradicted",
+      "subgroup": "translation"
+    },
+    {
+      "class_id": "E",
+      "ext_triplet": 7,
+      "ext_wells": 120,
+      "ext_with_max": 7,
+      "int_dna_range_uk": "−8,8…+1,3 %",
+      "note_uk": "torin-1/AZD8055/KU-0063794: 0/59 у MCF7/U2OS (60–110 %); виняток B2_A549 KU-0063794 4/15 with_max.",
+      "stance_v4": "contradicted",
+      "subgroup": "mTORC1_2_ATP"
+    },
+    {
+      "class_id": "E",
+      "ext_triplet": 43,
+      "ext_wells": 55,
+      "ext_with_max": 38,
+      "int_dna_range_uk": "−0,1…−0,1 %",
+      "note_uk": "everolimus відтворено на temsirolimus (17/25 трійка, 14/25 with_max, int_DNA +2,3 %), але густина LINCS обвалює E 29/75→2/75; H01–H06 біля краю.",
+      "stance_v4": "unresolved_density",
+      "subgroup": "mTORC1_rapalog"
+    }
+  ],
+  "two_tier_verdict": {
+    "confidence": "low",
+    "convergent_excluded_classes": [
+      "A"
+    ],
+    "convergent_excluded_subgroups": [
+      "A:stabilizer",
+      "A:destabilizer",
+      "D:PLK1",
+      "E:translation",
+      "E:mTORC1_2_ATP"
+    ],
+    "discriminating_experiment_uk": "Рандомізований повтор на MDA-MB-231 (TP53 R280K, 24 і 48 год) із позитивними контролями A–E та вимірами single-cell IntegratedIntensity_DNA, γH2AX, pH3, H3K9ac (дози рознесені по різних колонках).",
+    "formal_loco_safe": {
+      "fer_range_pct": [
+        0.0,
+        5.7
+      ],
+      "of": 4,
+      "rejected": 0,
+      "status": "incomplete"
+    },
+    "leading_class": "C",
+    "retracted_excluded": [
+      "PMC4365748 (Drug Des Devel Ther 2015, alisertib / MDA-MB-231)",
+      "PMID:25733818 (Drug Des Devel Ther 2015, danusertib / MDA-MB-231)"
+    ],
+    "unresolved_alternatives": [
+      "D:Aurora (головна альтернатива)",
+      "B:classI_HDAC (entinostat · вторинна)",
+      "E:mTORC1_rapalog (everolimus + temsirolimus · залежність від густини)"
+    ]
+  },
+  "version": "v4-extended",
+  "x_organelles_qc": {
+    "dna_proxy": {
+      "dilution_ratio": -0.914,
+      "mwu_p": 0.769,
+      "note_uk": "Геометричне розбавлення ДНК у X (x002×x003 = +0,32 %, ratio = −0,914, MWU p = 0,769): вказує на напруження з неінтеркалюючим C (+13…+58 %) та Aurora (+21…+112 %).",
+      "x002_times_x003_pct": 0.32
+    },
+    "ec80_rows": [
+      {
+        "bh_fdr_19": 0.0209,
+        "channel": "wv4",
+        "direction": "up",
+        "feature_id": "x010",
+        "label": "Organelles Org per Cell wv4",
+        "mwu_p_exact": 0.0055,
+        "n_outside_dmso": 3,
+        "n_same": 3,
+        "pct_vs_dmso_med": 23.25,
+        "robust_z": 4.01,
+        "role_uk": "AGP/актин/Гольджі (органели на клітину, незіставлена)",
+        "tier": "Tier 2",
+        "z_score": 3.41
+      },
+      {
+        "bh_fdr_19": 0.0209,
+        "channel": "wv3",
+        "direction": "up",
+        "feature_id": "x014",
+        "label": "Organelles 1 Org per Cell wv3",
+        "mwu_p_exact": 0.0055,
+        "n_outside_dmso": 3,
+        "n_same": 3,
+        "pct_vs_dmso_med": 25.14,
+        "robust_z": 9.07,
+        "role_uk": "RNA/SYTO14 (органели/ядерця на клітину, незіставлена)",
+        "tier": "Tier 2",
+        "z_score": 5.9
+      },
+      {
+        "bh_fdr_19": 0.0298,
+        "channel": "wv5",
+        "direction": "down",
+        "feature_id": "x007",
+        "label": "Cells Intensity (Cell) wv5",
+        "mwu_p_exact": 0.011,
+        "n_outside_dmso": 2,
+        "n_same": 3,
+        "pct_vs_dmso_med": -8.03,
+        "robust_z": -3.88,
+        "role_uk": "Mito середня інтенсивність (небезпечна для виключення C: FER 100 %)",
+        "tier": "Tier 2",
+        "z_score": -1.87
+      },
+      {
+        "bh_fdr_19": 0.0298,
+        "channel": "wv3",
+        "direction": "down",
+        "feature_id": "x018",
+        "label": "Organelles 2 Average Fiber Length wv3",
+        "mwu_p_exact": 0.011,
+        "n_outside_dmso": 2,
+        "n_same": 3,
+        "pct_vs_dmso_med": -2.69,
+        "robust_z": -4.56,
+        "role_uk": "RNA-канал, середня довжина волокна (НЕ тубулін!)",
+        "tier": "Tier 2",
+        "z_score": -1.76
+      },
+      {
+        "bh_fdr_19": 0.1044,
+        "channel": "wv1",
+        "direction": "down",
+        "feature_id": "x004",
+        "label": "Nuclei Max Intensity wv1",
+        "mwu_p_exact": 0.0604,
+        "n_outside_dmso": 2,
+        "n_same": 3,
+        "pct_vs_dmso_med": -11.9,
+        "robust_z": -1.48,
+        "role_uk": "Макс. інтенсивність ДНК (2/3 поза DMSO; 3/3 поза H15/L15 −20,9 %)",
+        "tier": "Tier 2",
+        "z_score": -1.29
+      },
+      {
+        "bh_fdr_19": 0.0731,
+        "channel": "wv1",
+        "direction": "down",
+        "feature_id": "x001",
+        "label": "Nuclei Nuclei Count wv1",
+        "mwu_p_exact": 0.0385,
+        "n_outside_dmso": 1,
+        "n_same": 3,
+        "pct_vs_dmso_med": -14.24,
+        "robust_z": -2.74,
+        "role_uk": "Кількість ядер (= x005 у 85/85 рядках; 85,6 % від сер. DMSO)",
+        "tier": "Tier 2",
+        "z_score": -2.26
+      },
+      {
+        "bh_fdr_19": 0.5858,
+        "channel": "wv5",
+        "direction": "down",
+        "feature_id": "x008",
+        "label": "Cells Max Intensity wv5",
+        "mwu_p_exact": 0.5549,
+        "n_outside_dmso": 0,
+        "n_same": 3,
+        "pct_vs_dmso_med": -29.29,
+        "robust_z": -0.52,
+        "role_uk": "QC: 16-біт насичення 65535 у L15 та K17 (непридатна для рішень)",
+        "tier": "Tier 4",
+        "z_score": -0.59
+      }
+    ]
+  }
+}

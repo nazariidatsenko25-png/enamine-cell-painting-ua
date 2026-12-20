@@ -1,0 +1,53 @@
+well,row,col,condition_id,compound,ec,replicate
+B02,B,2,dmso,DMSO,,1
+B03,B,3,dmso,DMSO,,2
+B04,B,4,dmso,DMSO,,3
+B05,B,5,dmso,DMSO,,4
+C02,C,2,piperine_ec90,Piperine,EC90,1
+C03,C,3,piperine_ec90,Piperine,EC90,2
+C04,C,4,piperine_ec90,Piperine,EC90,3
+C05,C,5,piperine_ec90,Piperine,EC90,4
+D02,D,2,piperine_ec50,Piperine,EC50,1
+D03,D,3,piperine_ec50,Piperine,EC50,2
+D04,D,4,piperine_ec50,Piperine,EC50,3
+D05,D,5,piperine_ec50,Piperine,EC50,4
+E02,E,2,piperine_ec20,Piperine,EC20,1
+E03,E,3,piperine_ec20,Piperine,EC20,2
+E04,E,4,piperine_ec20,Piperine,EC20,3
+E05,E,5,piperine_ec20,Piperine,EC20,4
+F02,F,2,cmpd1_ec90,Cmpd 1,EC90,1
+F03,F,3,cmpd1_ec90,Cmpd 1,EC90,2
+F04,F,4,cmpd1_ec90,Cmpd 1,EC90,3
+F05,F,5,cmpd1_ec90,Cmpd 1,EC90,4
+G02,G,2,cmpd1_ec50,Cmpd 1,EC50,1
+G03,G,3,cmpd1_ec50,Cmpd 1,EC50,2
+G04,G,4,cmpd1_ec50,Cmpd 1,EC50,3
+G05,G,5,cmpd1_ec50,Cmpd 1,EC50,4
+H02,H,2,cmpd1_ec20,Cmpd 1,EC20,1
+H03,H,3,cmpd1_ec20,Cmpd 1,EC20,2
+H04,H,4,cmpd1_ec20,Cmpd 1,EC20,3
+H05,H,5,cmpd1_ec20,Cmpd 1,EC20,4
+I02,I,2,cmpd2_ec90,Cmpd 2,EC90,1
+I03,I,3,cmpd2_ec90,Cmpd 2,EC90,2
+I04,I,4,cmpd2_ec90,Cmpd 2,EC90,3
+I05,I,5,cmpd2_ec90,Cmpd 2,EC90,4
+J02,J,2,cmpd2_ec50,Cmpd 2,EC50,1
+J03,J,3,cmpd2_ec50,Cmpd 2,EC50,2
+J04,J,4,cmpd2_ec50,Cmpd 2,EC50,3
+J05,J,5,cmpd2_ec50,Cmpd 2,EC50,4
+L02,L,2,cmpd3_ec90,Cmpd 3,EC90,1
+L03,L,3,cmpd3_ec90,Cmpd 3,EC90,2
+L04,L,4,cmpd3_ec90,Cmpd 3,EC90,3
+L05,L,5,cmpd3_ec90,Cmpd 3,EC90,4
+M02,M,2,cmpd3_ec50,Cmpd 3,EC50,1
+M03,M,3,cmpd3_ec50,Cmpd 3,EC50,2
+M04,M,4,cmpd3_ec50,Cmpd 3,EC50,3
+M05,M,5,cmpd3_ec50,Cmpd 3,EC50,4
+N02,N,2,cmpd3_ec20,Cmpd 3,EC20,1
+N03,N,3,cmpd3_ec20,Cmpd 3,EC20,2
+N04,N,4,cmpd3_ec20,Cmpd 3,EC20,3
+N05,N,5,cmpd3_ec20,Cmpd 3,EC20,4
+O02,O,2,cmpd2_ec20,Cmpd 2,EC20,1
+O03,O,3,cmpd2_ec20,Cmpd 2,EC20,2
+O04,O,4,cmpd2_ec20,Cmpd 2,EC20,3
+O05,O,5,cmpd2_ec20,Cmpd 2,EC20,4

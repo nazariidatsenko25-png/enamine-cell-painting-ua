@@ -1,0 +1,4 @@
+locale = "uk"
+entrypoint = "index.html"
+offline = true
+sections = ["overview", "explorer", "compare", "challenge", "validation", "bonus"]
